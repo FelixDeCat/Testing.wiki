@@ -1,0 +1,1 @@
+esta es una sidebar explicando estas paginas
